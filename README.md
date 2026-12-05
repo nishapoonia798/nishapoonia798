@@ -21,7 +21,7 @@ I automate cloud and network infrastructure, build CI/CD pipelines, and set up o
 | **Monitoring** | Prometheus, Grafana, Alertmanager, ELK Stack, Looker Studio, BigQuery |
 | **Scripting & OS** | Python, Bash, YAML, Linux (Ubuntu, CentOS, RHEL), Git |
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonaws&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?logo=amazonaws&logoColor=white)
 ![GCP](https://img.shields.io/badge/GCP-4285F4?logo=googlecloud&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
